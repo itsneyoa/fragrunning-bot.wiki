@@ -18,7 +18,7 @@ While the dependencies are being installed you can copy the configuration file.
 cp config.example.json config.json
 ```
 
-Next edit and setup the config file *config guide link*:
+Next edit and setup the config file as shown [here](https://github.com/itsneyoa/fragrunning-bot/wiki/Configuration):
 ```
 nano config.json
 ```
