@@ -10,7 +10,7 @@ cd fragrunning-bot
 
 Then install all the dependencies using Yarn.
 ```
-yarn
+yarn --ignore-engines
 ```
 
 While the dependencies are being installed you can copy the configuration file.
