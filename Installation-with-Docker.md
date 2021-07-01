@@ -1,0 +1,1 @@
+Docker and immediate deploy to digitalocean are still a wip
