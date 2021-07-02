@@ -1,5 +1,5 @@
 ## Introduction
-[Home](https://github.com/itsneyoa/fragrunning-bot/wiki) 
+[Home](https://github.com/itsneyoa/fragrunning-bot/wiki)  
 [Roadmap](https://github.com/itsneyoa/fragrunning-bot/wiki/Roadmap)
 
 ## Getting started
