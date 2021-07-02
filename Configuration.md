@@ -34,3 +34,14 @@ There are currently 5 modes implemented for various use cases.
 
 #### `Would you like to use a blacklist?`
 Lets you select users which will never be able to join parties selected by the bot. This only applies to `Everyone`, `Guild` and `Friends` modes. Again users are separated by commas (eg: `Jperrm, Grrynn, fireflame606`)
+
+---
+
+#### If you need to update the config you can re-run the tool using
+```
+yarn setup
+```
+or
+```
+node . --setup
+```
