@@ -1,5 +1,3 @@
-# NodeJS
-
 ## Prerequisites
 - Git
 - NodeJS >= 14
